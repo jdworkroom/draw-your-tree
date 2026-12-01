@@ -2,6 +2,8 @@
 
 A small web toy: draw a glowing green pixel Christmas tree with just your fingertip.
 
+<p align="center"><img src="images/preview.jpg" alt="Draw Your Tree preview" width="320"></p>
+
 **Try it:** https://drawyourtree.jdworkroom.workers.dev
 
 - Tap START, then show your index finger to the front camera. The snowy floor spreads and the tree begins to grow from the bottom.
