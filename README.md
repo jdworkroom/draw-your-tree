@@ -3,8 +3,8 @@
 A small web toy: draw a glowing green pixel Christmas tree with just your fingertip. 🎁
 
 <p align="center">
-  <img src="images/preview.jpg" alt="Draw Your Tree preview" height="440">
-  <img src="images/demo.gif" alt="Growing the tree with a fingertip" height="440">
+  <img src="images/preview.jpg" alt="Draw Your Tree preview" height="340">
+  <img src="images/demo.gif" alt="Growing the tree with a fingertip" height="340">
 </p>
 
 **Try it:** https://drawyourtree.jdworkroom.workers.dev
