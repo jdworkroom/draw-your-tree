@@ -1,6 +1,6 @@
-# Draw Your Tree
+# 🎄 Draw Your Tree ✨
 
-A small web toy: draw a glowing green pixel Christmas tree with just your fingertip.
+A small web toy: draw a glowing green pixel Christmas tree with just your fingertip. 🎁
 
 <p align="center">
   <img src="images/preview.jpg" alt="Draw Your Tree preview" height="440">
